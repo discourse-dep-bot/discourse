@@ -70,6 +70,66 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-11-27T18:16:14Z"
+    },
+    {
+      "number": 47005,
+      "kind": "batch",
+      "branch": "deps/batch-20261128-1919",
+      "base_sha": "125fa6f49d2f38cfcb75b5a537ed6ae0cb530e4b",
+      "head_sha": "466b7539b0da8879c0b1c99db0985e54539524d6",
+      "status": "draft",
+      "replaces": 46997,
+      "ready_at": null,
+      "comments_seen_at": "2026-11-28T19:20:03Z",
+      "updates": [
+        {
+          "ecosystem": "gem",
+          "name": "Ascii85",
+          "from": "2.0.1",
+          "to": "2.0.2"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "aws-partitions",
+          "from": "1.1309.0",
+          "to": "1.1310.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "aws-sdk-s3",
+          "from": "1.245.0",
+          "to": "1.245.1"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "webmock",
+          "from": "3.36.0",
+          "to": "3.37.0"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@rollup/browser",
+          "from": "4.68.7",
+          "to": "4.68.8",
+          "manifests": [
+            "frontend/asset-processor/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "terser",
+          "from": "5.51.3",
+          "to": "5.51.4",
+          "manifests": [
+            "frontend/asset-processor/package.json"
+          ]
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-11-28T19:20:03Z"
     }
   ],
   "held": [

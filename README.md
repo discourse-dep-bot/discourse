@@ -9,16 +9,11 @@ A run is in progress. Its lease expires at 2026-11-28T21:32:35Z.
 | PR | Kind | Status | CI | Updates | Notes |
 | --- | --- | --- | --- | --- | --- |
 | [#46991](https://github.com/discourse/discourse/pull/46991) | single | ready | green | 1 |  |
-| [#46997](https://github.com/discourse/discourse/pull/46997) | batch | ready | green | 1 |  |
-| [#47005](https://github.com/discourse/discourse/pull/47005) | batch | ready | green | 6 | replaces [#46997](https://github.com/discourse/discourse/pull/46997) |
+| [#47005](https://github.com/discourse/discourse/pull/47005) | batch | ready | green | 6 |  |
 
 ### [#46991](https://github.com/discourse/discourse/pull/46991) single
 
 - `rolldown` 1.2.7 → 1.2.19 (npm)
-
-### [#46997](https://github.com/discourse/discourse/pull/46997) batch
-
-- `terser` 5.51.3 → 5.51.4 (npm)
 
 ### [#47005](https://github.com/discourse/discourse/pull/47005) batch
 

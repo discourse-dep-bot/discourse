@@ -40,45 +40,13 @@
       "opened_at": "2026-11-27T17:14:09Z"
     },
     {
-      "number": 46997,
-      "kind": "batch",
-      "branch": "deps/batch-20261127-1815",
-      "base_sha": "8a70e6572fb2b12a87bf590ec96ed307d5a9f609",
-      "head_sha": "a0f913edc7c18f6c78ae1fbea556640da3c1db9c",
-      "status": "ready",
-      "replaces": null,
-      "ready_at": "2026-11-27T19:13:19Z",
-      "comments_seen_at": "2026-11-27T18:16:14Z",
-      "updates": [
-        {
-          "ecosystem": "npm",
-          "name": "terser",
-          "from": "5.51.3",
-          "to": "5.51.4",
-          "manifests": [
-            "frontend/asset-processor/package.json"
-          ]
-        }
-      ],
-      "fixes": [],
-      "ci": {
-        "head_sha": "a0f913edc7c18f6c78ae1fbea556640da3c1db9c",
-        "result": "green",
-        "retries": 1,
-        "failing": []
-      },
-      "bisect": null,
-      "escalated_at": null,
-      "opened_at": "2026-11-27T18:16:14Z"
-    },
-    {
       "number": 47005,
       "kind": "batch",
       "branch": "deps/batch-20261128-1919",
       "base_sha": "125fa6f49d2f38cfcb75b5a537ed6ae0cb530e4b",
       "head_sha": "466b7539b0da8879c0b1c99db0985e54539524d6",
       "status": "ready",
-      "replaces": 46997,
+      "replaces": null,
       "ready_at": "2026-11-28T19:33:06Z",
       "comments_seen_at": "2026-11-28T19:20:03Z",
       "updates": [

@@ -77,9 +77,9 @@
       "branch": "deps/batch-20261128-1919",
       "base_sha": "125fa6f49d2f38cfcb75b5a537ed6ae0cb530e4b",
       "head_sha": "466b7539b0da8879c0b1c99db0985e54539524d6",
-      "status": "draft",
+      "status": "ready",
       "replaces": 46997,
-      "ready_at": null,
+      "ready_at": "2026-11-28T19:33:06Z",
       "comments_seen_at": "2026-11-28T19:20:03Z",
       "updates": [
         {
@@ -126,7 +126,12 @@
         }
       ],
       "fixes": [],
-      "ci": null,
+      "ci": {
+        "head_sha": "466b7539b0da8879c0b1c99db0985e54539524d6",
+        "result": "green",
+        "retries": 0,
+        "failing": []
+      },
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-11-28T19:20:03Z"

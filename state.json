@@ -109,7 +109,7 @@
       "kind": "single",
       "branch": "deps/addressable-2.10.0",
       "base_sha": "977343c450db87cfcd88fe05d40f5fd4be9166f4",
-      "head_sha": "f77800c879a39025a6187d0b7a5a2d0a692c461f",
+      "head_sha": "9d7234175c9d3ad82326498a3f68bdcb4ce543fa",
       "status": "draft",
       "replaces": null,
       "ready_at": null,
@@ -122,7 +122,9 @@
           "to": "2.10.0"
         }
       ],
-      "fixes": [],
+      "fixes": [
+        "9d7234175c9d3ad82326498a3f68bdcb4ce543fa"
+      ],
       "ci": null,
       "bisect": null,
       "escalated_at": null,

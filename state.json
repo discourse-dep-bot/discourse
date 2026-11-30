@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-11-30T18:27:32Z",
-    "expires_at": "2026-11-30T20:27:32Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 46991,
@@ -140,8 +137,8 @@
     {
       "ecosystem": "npm",
       "name": "glob",
-      "versions": ">= 14.0.2",
-      "reason": "GHSA-3g3m-2fjr-6pw4 is fixed only in glob 14, and every package that installs glob allows only glob 7 to 13, so it would need a pnpm override",
+      "versions": ">= 13.0.7",
+      "reason": "GHSA-3g3m-2fjr-6pw4 is fixed in glob 13.0.7 and 14.0.2, but the vulnerable copies are glob 9.3.5 and 10.5.0, and their parents (babel-plugin-module-resolver 5.0.3 and rimraf 5.0.10, both the newest releases) allow only glob 9 and 10, so it would need a pnpm override",
       "since": "2026-11-18",
       "recheck_after": "2026-12-18"
     },

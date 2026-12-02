@@ -10,8 +10,7 @@ A run is in progress. Its lease expires at 2026-12-02T12:02:09Z.
 | --- | --- | --- | --- | --- | --- |
 | [#47189](https://github.com/discourse/discourse/pull/47189) | alerts | ready | green | 7 |  |
 | [#46991](https://github.com/discourse/discourse/pull/46991) | single | ready | green | 1 |  |
-| [#47045](https://github.com/discourse/discourse/pull/47045) | batch | ready | green | 6 |  |
-| [#47190](https://github.com/discourse/discourse/pull/47190) | batch | ready | green | 7 | replaces [#47045](https://github.com/discourse/discourse/pull/47045) |
+| [#47190](https://github.com/discourse/discourse/pull/47190) | batch | ready | green | 7 |  |
 | [#47046](https://github.com/discourse/discourse/pull/47046) | single | ready | green | 1 |  |
 
 ### [#47189](https://github.com/discourse/discourse/pull/47189) alerts
@@ -27,15 +26,6 @@ A run is in progress. Its lease expires at 2026-12-02T12:02:09Z.
 ### [#46991](https://github.com/discourse/discourse/pull/46991) single
 
 - `rolldown` 1.2.7 → 1.2.19 (npm)
-
-### [#47045](https://github.com/discourse/discourse/pull/47045) batch
-
-- `Ascii85` 2.0.1 → 2.0.2 (gem)
-- `aws-partitions` 1.1309.0 → 1.1310.0 (gem)
-- `aws-sdk-s3` 1.245.0 → 1.245.1 (gem)
-- `webmock` 3.36.0 → 3.38.0 (gem)
-- `@rollup/browser` 4.68.7 → 4.68.8 (npm)
-- `terser` 5.51.3 → 5.51.4 (npm)
 
 ### [#47190](https://github.com/discourse/discourse/pull/47190) batch
 

@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-02T17:31:05Z",
-    "expires_at": "2026-12-02T19:31:05Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 46991,
@@ -174,7 +171,7 @@
       "ecosystem": "npm",
       "name": "glob",
       "versions": ">= 13.0.7",
-      "reason": "GHSA-3g3m-2fjr-6pw4 is fixed in glob 13.0.7 and 14.0.2, but the vulnerable copies are glob 9.3.5 and 10.5.0, whose parents (babel-plugin-module-resolver 5.0.3 and rimraf 5.0.10, both the newest releases) allow only glob 9 and 10; GHSA-qxr8-q827-836c affects glob 13.0.7 and is fixed only in 14.0.6, and ember-cli, testem, rimraf 6, cacache and @npmcli allow only glob 13; both would need a pnpm override",
+      "reason": "GHSA-3g3m-2fjr-6pw4 is fixed in glob 13.0.7 and 14.0.2, but the vulnerable copies are glob 9.3.5 and 10.5.0, and babel-plugin-module-resolver 5.0.3, the newest release, allows only glob 9; GHSA-qxr8-q827-836c affects glob 13.0.7 and is fixed only in 14.0.6, and ember-cli 7.4.0 and testem 3.21.5, the newest releases, allow only glob 13 (rimraf, cacache and @npmcli now allow glob 14); both would need a pnpm override",
       "since": "2026-11-18",
       "recheck_after": "2026-12-18"
     },

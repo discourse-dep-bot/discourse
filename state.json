@@ -69,6 +69,99 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-11-30T09:31:12Z"
+    },
+    {
+      "number": 47205,
+      "kind": "batch",
+      "branch": "deps/batch-20261202-1448",
+      "base_sha": "140deecb444a80fe004682d9154601d28ad97350",
+      "head_sha": "06bea9be52e5352d8d556f1eb7bd529318d81f4a",
+      "status": "draft",
+      "replaces": null,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-02T14:48:58Z",
+      "updates": [
+        {
+          "ecosystem": "gem",
+          "name": "rubocop",
+          "from": "1.92.3",
+          "to": "1.93.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "rubocop-ast",
+          "from": "1.53.0",
+          "to": "1.54.0"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/commands",
+          "from": "6.11.1",
+          "to": "6.11.2",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/search",
+          "from": "6.7.2",
+          "to": "6.7.3",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/view",
+          "from": "6.43.15",
+          "to": "6.44.0",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/common",
+          "from": "1.5.6",
+          "to": "1.5.7",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/javascript",
+          "from": "1.5.6",
+          "to": "1.5.7",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/lr",
+          "from": "1.4.12",
+          "to": "1.4.13",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vitest",
+          "from": "5.1.1",
+          "to": "5.1.2",
+          "manifests": [
+            "frontend/asset-processor/package.json"
+          ]
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-02T14:48:58Z"
     }
   ],
   "held": [

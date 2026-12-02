@@ -174,7 +174,7 @@
       "kind": "batch",
       "branch": "deps/batch-20261202-0945",
       "base_sha": "5fa7bcccc9d597cceaf64089f754610b61b77fd2",
-      "head_sha": "28fd335e99358b896c1f82b5713b81f06bbaa9cd",
+      "head_sha": "06ec46da9bbb5f1c7926708cc0fa5e008b03f401",
       "status": "draft",
       "replaces": 47045,
       "ready_at": null,
@@ -232,7 +232,9 @@
           ]
         }
       ],
-      "fixes": [],
+      "fixes": [
+        "06ec46da9bbb5f1c7926708cc0fa5e008b03f401"
+      ],
       "ci": null,
       "bisect": null,
       "escalated_at": null,

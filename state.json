@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-02T09:31:48Z",
-    "expires_at": "2026-12-02T11:31:48Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 47189,
@@ -350,9 +347,9 @@
       "ecosystem": "npm",
       "name": "@glint/*",
       "versions": "> current",
-      "reason": "newer releases need typescript below 7, and Discourse uses typescript 7.1",
+      "reason": "updating @glint/* re-resolves @volar/* to 2.4.31, whose typescript peer range is below 7, and Discourse uses typescript 7.1, so pnpm fails on unmet peers",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-02"
+      "recheck_after": "2026-12-16"
     },
     {
       "ecosystem": "npm",

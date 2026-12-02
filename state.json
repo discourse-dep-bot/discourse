@@ -11,9 +11,9 @@
       "branch": "deps/alerts-20261202-0945",
       "base_sha": "5fa7bcccc9d597cceaf64089f754610b61b77fd2",
       "head_sha": "33c688a760cdf8f45be75895e9bcc75e47ca4cb5",
-      "status": "draft",
+      "status": "ready",
       "replaces": null,
-      "ready_at": null,
+      "ready_at": "2026-12-02T09:47:41Z",
       "comments_seen_at": "2026-12-02T09:35:16Z",
       "updates": [
         {
@@ -60,7 +60,12 @@
         }
       ],
       "fixes": [],
-      "ci": null,
+      "ci": {
+        "head_sha": "33c688a760cdf8f45be75895e9bcc75e47ca4cb5",
+        "result": "green",
+        "retries": 0,
+        "failing": []
+      },
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-02T09:35:16Z"

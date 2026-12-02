@@ -6,6 +6,66 @@
   },
   "prs": [
     {
+      "number": 47189,
+      "kind": "alerts",
+      "branch": "deps/alerts-20261202-0945",
+      "base_sha": "5fa7bcccc9d597cceaf64089f754610b61b77fd2",
+      "head_sha": "33c688a760cdf8f45be75895e9bcc75e47ca4cb5",
+      "status": "draft",
+      "replaces": null,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-02T09:35:16Z",
+      "updates": [
+        {
+          "ecosystem": "npm",
+          "name": "cross-spawn",
+          "from": "7.0.6",
+          "to": "7.1.2"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "engine.io",
+          "from": "6.6.11",
+          "to": "6.6.13"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "socket.io-adapter",
+          "from": "2.5.8",
+          "to": "2.5.9"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tar",
+          "from": "7.5.22",
+          "to": "7.5.24"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "websocket-driver",
+          "from": "0.7.5",
+          "to": "0.8.3"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "websocket-extensions",
+          "from": "0.1.4",
+          "to": "0.2.0"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "from": "8.21.3",
+          "to": "8.23.0"
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-02T09:35:16Z"
+    },
+    {
       "number": 46991,
       "kind": "single",
       "branch": "deps/rolldown-1.2.19-20261127-1713",
@@ -141,7 +201,7 @@
       "ecosystem": "npm",
       "name": "glob",
       "versions": ">= 13.0.7",
-      "reason": "GHSA-3g3m-2fjr-6pw4 is fixed in glob 13.0.7 and 14.0.2, but the vulnerable copies are glob 9.3.5 and 10.5.0, and their parents (babel-plugin-module-resolver 5.0.3 and rimraf 5.0.10, both the newest releases) allow only glob 9 and 10, so it would need a pnpm override",
+      "reason": "GHSA-3g3m-2fjr-6pw4 is fixed in glob 13.0.7 and 14.0.2, but the vulnerable copies are glob 9.3.5 and 10.5.0, whose parents (babel-plugin-module-resolver 5.0.3 and rimraf 5.0.10, both the newest releases) allow only glob 9 and 10; GHSA-qxr8-q827-836c affects glob 13.0.7 and is fixed only in 14.0.6, and ember-cli, testem, rimraf 6, cacache and @npmcli allow only glob 13; both would need a pnpm override",
       "since": "2026-11-18",
       "recheck_after": "2026-12-18"
     },
@@ -149,7 +209,7 @@
       "ecosystem": "npm",
       "name": "minimatch",
       "versions": ">= 11.0.1",
-      "reason": "GHSA-g3hv-75wg-m249 is fixed only in minimatch 11, and every package that installs minimatch allows only minimatch 3 to 10, so it would need a pnpm override",
+      "reason": "GHSA-g3hv-75wg-m249 is fixed only in minimatch 11.0.1 and GHSA-c859-jr93-m5j4 only in 11.0.8, and every package that installs minimatch allows only minimatch 3 to 10, so it would need a pnpm override",
       "since": "2026-11-18",
       "recheck_after": "2026-12-18"
     },
@@ -376,6 +436,14 @@
       "reason": "1.14.0 changes how the serializer builds its output, and a table inside a blockquote loses the \"> \" prefix on every other line, so the prosemirror-editor \"table within quotes\" test fails (found in #46980)",
       "since": "2026-11-27",
       "recheck_after": "2026-12-27"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tar",
+      "versions": ">= 8.0.0",
+      "reason": "most of the tar advisories published on 2026-12-01 and 2026-12-02 (such as GHSA-25mm-r35j-6hgm and GHSA-7c32-79xj-j3jp) are fixed only in tar 8, and node-gyp 13.1.0 and pacote 22.0.1, the newest releases, allow only tar 7, so it would need a pnpm override; #47189 moves tar to 7.5.24, which fixes GHSA-ph3c-p786-j4rp",
+      "since": "2026-12-02",
+      "recheck_after": "2027-01-02"
     }
   ],
   "handed_over": []

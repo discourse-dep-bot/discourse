@@ -8,22 +8,12 @@ A run is in progress. Its lease expires at 2026-12-03T13:31:08Z.
 
 | PR | Kind | Status | CI | Updates | Notes |
 | --- | --- | --- | --- | --- | --- |
-| [#47264](https://github.com/discourse/discourse/pull/47264) | batch | ready | green | 2 |  |
-| [#47265](https://github.com/discourse/discourse/pull/47265) | single | draft | running, 2 failing | 2 |  |
-
-### [#47264](https://github.com/discourse/discourse/pull/47264) batch
-
-- `aws-partitions` 1.1311.0 → 1.1312.0 (gem)
-- `lefthook` 2.2.3 → 2.2.4 (npm)
+| [#47265](https://github.com/discourse/discourse/pull/47265) | single | ready | green | 2 |  |
 
 ### [#47265](https://github.com/discourse/discourse/pull/47265) single
 
 - `redis` 6.0.0 → 6.1.1 (gem)
 - `redis-client` 0.30.1 → 0.31.0 (gem)
-
-Failing:
-- `plugins/chat/spec/system/chat_composer_draft_spec.rb:55`
-- `plugins/chat/spec/system/chat_composer_draft_spec.rb:150`
 
 ## Held
 
@@ -63,8 +53,7 @@ Failing:
 
 ## Latest activity
 
-### 2026-12-03T11:18:49Z
+### 2026-12-03T11:31:40Z
 
-- Marked #47264 (batch) ready for review. Every check passed. The `Pull Request Labeler` and `check-pr-body` workflows ended in `startup_failure`, but they do so on every PR in the repository today and do not report a check.
-- #47265 (`redis`) failed `chat_composer_draft_spec.rb:55` and `:150` in plugins (chat) system ([run](https://github.com/discourse/discourse/actions/runs/47092645314)). The same specs fail on unrelated PRs, such as `serve-font-unicode-ranges` and Dependabot's `@dagrejs/dagre` PR, so I pushed the same commit as `445c6ac0ca`, which is retry 1.
-- No new `alerts` PR. The only advisories are for `tar` 8, `glob`, `minimatch` and `rack-protection`, which are all held. `node-gyp` 13.1.0 and `pacote` 22.0.2 still allow only `tar` 7.
+- #47264 (batch) was closed with a comment asking for a fresh PR with the updates it skipped, so it is no longer tracked.
+- Marked #47265 (`redis` 6.1.1) ready for review. Every check passed on the retry, so the chat composer draft failures were flaky.

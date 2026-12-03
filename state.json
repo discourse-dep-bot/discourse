@@ -6,52 +6,14 @@
   },
   "prs": [
     {
-      "number": 47264,
-      "kind": "batch",
-      "branch": "deps/batch-20261203-1105",
-      "base_sha": "01674364b84d23f7b5a1913986a2d0c43a57f3e2",
-      "head_sha": "45316f46e8f6d206fb5dd6c0900e70e737f1415f",
-      "status": "ready",
-      "replaces": null,
-      "ready_at": "2026-12-03T11:17:02Z",
-      "comments_seen_at": "2026-12-03T11:05:56Z",
-      "updates": [
-        {
-          "ecosystem": "gem",
-          "name": "aws-partitions",
-          "from": "1.1311.0",
-          "to": "1.1312.0"
-        },
-        {
-          "ecosystem": "npm",
-          "name": "lefthook",
-          "from": "2.2.3",
-          "to": "2.2.4",
-          "manifests": [
-            "package.json"
-          ]
-        }
-      ],
-      "fixes": [],
-      "ci": {
-        "head_sha": "45316f46e8f6d206fb5dd6c0900e70e737f1415f",
-        "result": "green",
-        "retries": 0,
-        "failing": []
-      },
-      "bisect": null,
-      "escalated_at": null,
-      "opened_at": "2026-12-03T11:05:56Z"
-    },
-    {
       "number": 47265,
       "kind": "single",
       "branch": "deps/redis-6.1.1",
       "base_sha": "01674364b84d23f7b5a1913986a2d0c43a57f3e2",
       "head_sha": "445c6ac0cab97568322bff3db1751581254c9ecc",
-      "status": "draft",
+      "status": "ready",
       "replaces": null,
-      "ready_at": null,
+      "ready_at": "2026-12-03T11:31:35Z",
       "comments_seen_at": "2026-12-03T11:06:29Z",
       "updates": [
         {
@@ -70,12 +32,9 @@
       "fixes": [],
       "ci": {
         "head_sha": "445c6ac0cab97568322bff3db1751581254c9ecc",
-        "result": null,
+        "result": "green",
         "retries": 1,
-        "failing": [
-          "plugins/chat/spec/system/chat_composer_draft_spec.rb:55",
-          "plugins/chat/spec/system/chat_composer_draft_spec.rb:150"
-        ]
+        "failing": []
       },
       "bisect": null,
       "escalated_at": null,

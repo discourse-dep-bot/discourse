@@ -4,7 +4,41 @@
     "run_id": "2026-12-03T11:01:11Z",
     "expires_at": "2026-12-03T13:01:11Z"
   },
-  "prs": [],
+  "prs": [
+    {
+      "number": 47264,
+      "kind": "batch",
+      "branch": "deps/batch-20261203-1105",
+      "base_sha": "01674364b84d23f7b5a1913986a2d0c43a57f3e2",
+      "head_sha": "45316f46e8f6d206fb5dd6c0900e70e737f1415f",
+      "status": "draft",
+      "replaces": null,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-03T11:05:56Z",
+      "updates": [
+        {
+          "ecosystem": "gem",
+          "name": "aws-partitions",
+          "from": "1.1311.0",
+          "to": "1.1312.0"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lefthook",
+          "from": "2.2.3",
+          "to": "2.2.4",
+          "manifests": [
+            "package.json"
+          ]
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-03T11:05:56Z"
+    }
+  ],
   "held": [
     {
       "ecosystem": "npm",

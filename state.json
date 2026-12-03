@@ -48,7 +48,7 @@
       "kind": "single",
       "branch": "deps/redis-6.1.1",
       "base_sha": "01674364b84d23f7b5a1913986a2d0c43a57f3e2",
-      "head_sha": "b468e8efb545ec4fe5497f6d8e630d6996e2f6e1",
+      "head_sha": "445c6ac0cab97568322bff3db1751581254c9ecc",
       "status": "draft",
       "replaces": null,
       "ready_at": null,
@@ -68,7 +68,15 @@
         }
       ],
       "fixes": [],
-      "ci": null,
+      "ci": {
+        "head_sha": "445c6ac0cab97568322bff3db1751581254c9ecc",
+        "result": null,
+        "retries": 1,
+        "failing": [
+          "plugins/chat/spec/system/chat_composer_draft_spec.rb:55",
+          "plugins/chat/spec/system/chat_composer_draft_spec.rb:150"
+        ]
+      },
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-03T11:06:29Z"

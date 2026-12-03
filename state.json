@@ -6,41 +6,6 @@
   },
   "prs": [
     {
-      "number": 47265,
-      "kind": "single",
-      "branch": "deps/redis-6.1.1",
-      "base_sha": "01674364b84d23f7b5a1913986a2d0c43a57f3e2",
-      "head_sha": "445c6ac0cab97568322bff3db1751581254c9ecc",
-      "status": "ready",
-      "replaces": null,
-      "ready_at": "2026-12-03T11:31:35Z",
-      "comments_seen_at": "2026-12-03T11:06:29Z",
-      "updates": [
-        {
-          "ecosystem": "gem",
-          "name": "redis",
-          "from": "6.0.0",
-          "to": "6.1.1"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "redis-client",
-          "from": "0.30.1",
-          "to": "0.31.0"
-        }
-      ],
-      "fixes": [],
-      "ci": {
-        "head_sha": "445c6ac0cab97568322bff3db1751581254c9ecc",
-        "result": "green",
-        "retries": 1,
-        "failing": []
-      },
-      "bisect": null,
-      "escalated_at": null,
-      "opened_at": "2026-12-03T11:06:29Z"
-    },
-    {
       "number": 47266,
       "kind": "batch",
       "branch": "deps/batch-20261203-1134",

@@ -6,31 +6,7 @@ A run is in progress. Its lease expires at 2026-12-03T13:01:11Z.
 
 ## Open PRs
 
-| PR | Kind | Status | CI | Updates | Notes |
-| --- | --- | --- | --- | --- | --- |
-| [#46991](https://github.com/discourse/discourse/pull/46991) | single | ready | green | 1 |  |
-| [#47046](https://github.com/discourse/discourse/pull/47046) | single | ready | green | 1 |  |
-| [#47205](https://github.com/discourse/discourse/pull/47205) | batch | ready | green | 9 |  |
-
-### [#46991](https://github.com/discourse/discourse/pull/46991) single
-
-- `rolldown` 1.2.7 → 1.2.19 (npm)
-
-### [#47046](https://github.com/discourse/discourse/pull/47046) single
-
-- `addressable` 2.9.2 → 2.10.0 (gem)
-
-### [#47205](https://github.com/discourse/discourse/pull/47205) batch
-
-- `rubocop` 1.92.3 → 1.93.0 (gem)
-- `rubocop-ast` 1.53.0 → 1.54.0 (gem)
-- `@codemirror/commands` 6.11.1 → 6.11.2 (npm)
-- `@codemirror/search` 6.7.2 → 6.7.3 (npm)
-- `@codemirror/view` 6.43.15 → 6.44.0 (npm)
-- `@lezer/common` 1.5.6 → 1.5.7 (npm)
-- `@lezer/javascript` 1.5.6 → 1.5.7 (npm)
-- `@lezer/lr` 1.4.12 → 1.4.13 (npm)
-- `vitest` 5.1.1 → 5.1.2 (npm)
+None.
 
 ## Held
 

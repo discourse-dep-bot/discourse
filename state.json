@@ -119,6 +119,30 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-03T12:47:14Z"
+    },
+    {
+      "number": 47281,
+      "kind": "batch",
+      "branch": "deps/batch-20261203-1348",
+      "base_sha": "407825f5c407105fbdd3e33340cfd40fd0df0b7b",
+      "head_sha": "4c55bbe77649ea53b70cc921bb9baaa9c5ea0cd4",
+      "status": "draft",
+      "replaces": null,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-03T13:49:19Z",
+      "updates": [
+        {
+          "ecosystem": "gem",
+          "name": "hashie",
+          "from": "5.1.0",
+          "to": "5.2.0"
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-03T13:49:19Z"
     }
   ],
   "held": [

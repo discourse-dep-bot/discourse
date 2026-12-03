@@ -89,7 +89,7 @@ Read any new comments (see "Comments"). Then take the first action that matches:
 | Situation | Action |
 | --- | --- |
 | Merged | Remove it from `prs`. If a draft `replaces` it, rebuild that draft, since main now has the merged updates, and clear its `replaces`. |
-| Closed by someone else | A person decided against it. Remove it from `prs`, and hold its updates with the reason "PR #n was closed". If a draft `replaces` it, rebuild that draft without the held updates, and clear its `replaces`. |
+| Closed by someone else | Remove it from `prs`. If a draft `replaces` it, clear its `replaces`. |
 | Head commit is not the recorded `head_sha` | Someone else has pushed to it. Move it from `prs` to `handed_over`, and never touch it again. |
 | Draft with conflicts, or `pnpm-lock.yaml` or `Gemfile.lock` changed on main since `base_sha` | Rebuild it. |
 | Draft whose workflow runs are waiting for approval (conclusion `action_required`) | Nothing. A maintainer has to approve CI for PRs from forks. If it has waited more than a day, escalate. |

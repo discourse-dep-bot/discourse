@@ -11,9 +11,9 @@
       "branch": "deps/batch-20261203-1105",
       "base_sha": "01674364b84d23f7b5a1913986a2d0c43a57f3e2",
       "head_sha": "45316f46e8f6d206fb5dd6c0900e70e737f1415f",
-      "status": "draft",
+      "status": "ready",
       "replaces": null,
-      "ready_at": null,
+      "ready_at": "2026-12-03T11:17:02Z",
       "comments_seen_at": "2026-12-03T11:05:56Z",
       "updates": [
         {
@@ -33,7 +33,12 @@
         }
       ],
       "fixes": [],
-      "ci": null,
+      "ci": {
+        "head_sha": "45316f46e8f6d206fb5dd6c0900e70e737f1415f",
+        "result": "green",
+        "retries": 0,
+        "failing": []
+      },
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-03T11:05:56Z"

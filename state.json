@@ -119,6 +119,54 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-03T12:04:39Z"
+    },
+    {
+      "number": 47274,
+      "kind": "single",
+      "branch": "deps/rolldown-1.3.3-20261203-1246",
+      "base_sha": "e202a1b346d9502f38dc35f096536ca2e344dcf8",
+      "head_sha": "5e79a27e693af08d31e38ff47d7e4d44156d3111",
+      "status": "draft",
+      "replaces": 47267,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-03T12:47:14Z",
+      "updates": [
+        {
+          "ecosystem": "npm",
+          "name": "rolldown",
+          "from": "1.2.19",
+          "to": "1.3.3",
+          "manifests": [
+            "frontend/asset-processor/package.json",
+            "frontend/discourse/package.json",
+            "frontend/pretty-text-processor/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite",
+          "from": "8.2.4",
+          "to": "8.4.0",
+          "manifests": [
+            "frontend/asset-processor/package.json",
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@rolldown/pluginutils",
+          "from": "1.0.1",
+          "to": "1.1.1",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-03T12:47:14Z"
     }
   ],
   "held": [

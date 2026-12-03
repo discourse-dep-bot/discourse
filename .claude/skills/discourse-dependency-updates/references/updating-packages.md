@@ -43,22 +43,22 @@ An exact-version entry stops having any effect once that version is 7 days old. 
 | `batch` | Every other eligible update: gems, npm packages and GitHub Actions | `DEPS: Bump dependencies` |
 | `single` | See below | `DEPS: Bump <name> from <old> to <new>` |
 
-These get a `single` PR:
+An update gets a `single` PR only when one of these is true:
 
-- Major versions.
-- The database driver, the HTTP stack, and JSON parsing (`pg`, `net-http`, `json`, `oj`).
-- The JS bundler (`rolldown`).
-- Anything that needs code changes beyond updating a spec's expected string.
+- It needs code changes beyond updating a spec's expected string.
+- Its release notes or CI show a specific problem for Discourse that reviewers should judge on their own. Say what the problem is in the PR body.
+
+Everything else goes in `batch`, whatever the package or the size of the version change.
 
 Some packages must move together, in the same PR: the `@embroider/*` packages, the `@warp-drive/*` packages, and `@atlaskit/pragmatic-drag-and-drop` with its auto-scroll package.
 
 ## Read the release notes
 
-Skim each package's release notes across the version range for breaking changes, deprecations and changed defaults. Where something looks relevant, `git grep` for how Discourse uses it. Read more closely for majors and for `single` updates.
+Skim each package's release notes across the version range for breaking changes, deprecations and changed defaults. Where something looks relevant, `git grep` for how Discourse uses it. Read more closely when a release lists breaking changes.
 
 The notes are usually in the repository's `CHANGELOG.md` or GitHub releases. Gems often list a `changelog_uri` on rubygems.org. Many npm packages ship `CHANGELOG.md` in their tarball, which helps when the GitHub repository is out of date.
 
-A release-notes concern is a reason to hold the update (see `references/state.md`), with the concern as the reason.
+Hold an update when a release-notes concern means it cannot go in as it is (see `references/state.md`), with the concern as the reason. When reviewers can decide on the concern from the PR itself, give the update a `single` PR.
 
 ## Apply
 

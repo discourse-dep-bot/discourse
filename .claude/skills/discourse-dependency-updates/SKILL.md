@@ -17,7 +17,7 @@ It keeps these PRs going:
 | --- | --- | --- |
 | `alerts` | Updates that fix a known advisory | `DEPS: Bump dependencies with security alerts` |
 | `batch` | Every other eligible update | `DEPS: Bump dependencies` |
-| `single` | Majors, core runtime packages, anything needing code changes | `DEPS: Bump <name> from <old> to <new>` |
+| `single` | Updates that need code changes, or that have a specific problem for reviewers to judge | `DEPS: Bump <name> from <old> to <new>` |
 
 `references/updating-packages.md` covers finding updates, sorting them into these kinds, applying them, and writing the commit.
 

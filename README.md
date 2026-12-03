@@ -8,16 +8,9 @@ A run is in progress. Its lease expires at 2026-12-03T15:46:08Z.
 
 | PR | Kind | Status | CI | Updates | Notes |
 | --- | --- | --- | --- | --- | --- |
-| [#47267](https://github.com/discourse/discourse/pull/47267) | single | ready | green | 3 |  |
 | [#47268](https://github.com/discourse/discourse/pull/47268) | single | ready | green | 1 |  |
 | [#47270](https://github.com/discourse/discourse/pull/47270) | single | ready | green | 1 |  |
-| [#47274](https://github.com/discourse/discourse/pull/47274) | single | ready | green | 3 | replaces [#47267](https://github.com/discourse/discourse/pull/47267) |
-
-### [#47267](https://github.com/discourse/discourse/pull/47267) single
-
-- `rolldown` 1.2.19 → 1.3.3 (npm)
-- `vite` 8.2.4 → 8.4.0 (npm)
-- `@rolldown/pluginutils` 1.0.1 → 1.1.1 (npm)
+| [#47274](https://github.com/discourse/discourse/pull/47274) | single | ready | green | 3 |  |
 
 ### [#47268](https://github.com/discourse/discourse/pull/47268) single
 

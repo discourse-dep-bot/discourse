@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-03T13:01:10Z",
-    "expires_at": "2026-12-03T15:01:10Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 47267,
@@ -14,7 +11,7 @@
       "status": "ready",
       "replaces": null,
       "ready_at": "2026-12-03T12:16:48Z",
-      "comments_seen_at": "2026-12-03T11:36:04Z",
+      "comments_seen_at": "2026-12-03T12:47:13Z",
       "updates": [
         {
           "ecosystem": "npm",

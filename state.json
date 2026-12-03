@@ -202,6 +202,34 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-03T11:36:35Z"
+    },
+    {
+      "number": 47270,
+      "kind": "single",
+      "branch": "deps/glimmer-syntax-0.97.0",
+      "base_sha": "8d8dff277f0791a5db6a2fcd808b49537f382721",
+      "head_sha": "3132fdaea557a2866b3e9c83cd2fa8df8f0a7473",
+      "status": "draft",
+      "replaces": null,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-03T12:04:39Z",
+      "updates": [
+        {
+          "ecosystem": "npm",
+          "name": "@glimmer/syntax",
+          "from": "0.95.0",
+          "to": "0.97.0",
+          "manifests": [
+            "frontend/asset-processor/package.json",
+            "frontend/discourse/package.json"
+          ]
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-03T12:04:39Z"
     }
   ],
   "held": [

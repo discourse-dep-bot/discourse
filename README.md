@@ -11,7 +11,7 @@ A run is in progress. Its lease expires at 2026-12-03T16:16:07Z.
 | [#47268](https://github.com/discourse/discourse/pull/47268) | single | ready | green | 1 |  |
 | [#47270](https://github.com/discourse/discourse/pull/47270) | single | ready | green | 1 |  |
 | [#47274](https://github.com/discourse/discourse/pull/47274) | single | ready | green | 3 |  |
-| [#47281](https://github.com/discourse/discourse/pull/47281) | batch | draft | running | 1 |  |
+| [#47281](https://github.com/discourse/discourse/pull/47281) | batch | ready | green | 1 |  |
 
 ### [#47268](https://github.com/discourse/discourse/pull/47268) single
 

@@ -203,7 +203,7 @@ For each kind with no open PR, `alerts` first:
 
 1. Find candidate updates, following `references/updating-packages.md`. Leave out:
    - updates that are held, unless the hold's `recheck_after` date has passed or a newer version is out
-   - updates that are already in an open PR, including handed-over PRs
+   - updates that are already in one of the agent's open PRs (`prs` or `handed_over`). Ignore PRs by anyone else, such as Dependabot.
 
    Add any updates that a previous PR of the same kind set aside.
 2. If nothing is left, move on.

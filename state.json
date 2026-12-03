@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-03T19:12:31Z",
-    "expires_at": "2026-12-03T21:12:31Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 47268,
@@ -195,7 +192,7 @@
       "ecosystem": "gem",
       "name": "oauth2",
       "versions": ">= 2.1.0",
-      "reason": "2.1.0 blocks cross-origin redirects by default; 2.0.26 has the same security fix",
+      "reason": "2.1.0 blocks cross-origin redirects by default. GHSA-h4fh-g8xf-8255 (critical) is fixed only in 2.1.0: 2.0.26 is protected only when OAuth2::Client.new gets allow_cross_origin_redirects: false, which lib/auth/google_oauth2_authenticator.rb and the omniauth strategies do not pass; a person must decide between 2.1.0 and that option",
       "since": "2026-11-18",
       "recheck_after": "2026-12-18"
     },

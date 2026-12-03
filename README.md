@@ -8,26 +8,9 @@ A run is in progress. Its lease expires at 2026-12-03T14:46:11Z.
 
 | PR | Kind | Status | CI | Updates | Notes |
 | --- | --- | --- | --- | --- | --- |
-| [#47266](https://github.com/discourse/discourse/pull/47266) | batch | ready | green | 13 |  |
 | [#47267](https://github.com/discourse/discourse/pull/47267) | single | ready | green | 3 |  |
 | [#47268](https://github.com/discourse/discourse/pull/47268) | single | ready | green | 1 |  |
 | [#47270](https://github.com/discourse/discourse/pull/47270) | single | ready | green | 1 |  |
-
-### [#47266](https://github.com/discourse/discourse/pull/47266) batch
-
-- `aws-partitions` 1.1311.0 → 1.1312.0 (gem)
-- `hashdiff` 1.2.2 → 1.3.0 (gem)
-- `jwt` 3.3.0 → 3.3.1 (gem)
-- `pitchfork` 0.18.4 → 0.19.0 (gem)
-- `puma` 8.1.2 → 8.1.3 (gem)
-- `@codemirror/view` 6.44.0 → 6.44.1 (npm)
-- `@dagrejs/dagre` 3.1.3 → 3.1.4 (npm)
-- `@tanstack/virtual-core` 3.19.11 → 3.19.13 (npm)
-- `@types/node` 26.6.6 → 26.6.11 (npm)
-- `babel-plugin-debug-macros` 2.0.0 → 2.0.1 (npm)
-- `babel-plugin-ember-template-compilation` 4.0.1 → 4.0.2 (npm)
-- `chart.js` 4.6.1 → 4.6.2 (npm)
-- `lefthook` 2.2.3 → 2.2.4 (npm)
 
 ### [#47267](https://github.com/discourse/discourse/pull/47267) single
 
@@ -80,9 +63,6 @@ A run is in progress. Its lease expires at 2026-12-03T14:46:11Z.
 
 ## Latest activity
 
-### 2026-12-03T12:17:38Z
+### 2026-12-03T12:46:30Z
 
-- Marked #47267 (`rolldown` 1.3.3), #47268 (`rack` 2.2.26) and #47270 (`@glimmer/syntax` 0.97.0) ready for review. Every check passed, and none of them had comments. The `Pull Request Labeler` and `check-pr-body` workflows still end in `startup_failure`, as they do on every PR, and do not report a check.
-- #47266 (batch) is ready, mergeable and has no comments. It has been ready for less than a day, so it is not superseded.
-- No new `alerts` PR. The only advisories are for `tar` 8, `glob`, `minimatch` and `rack-protection`, which are all held. `node-gyp` 13.1.0, `pacote` 22.0.2, `ember-cli` 7.4.0, `testem` 3.21.5 and `babel-plugin-module-resolver` 5.0.3 have not changed their ranges.
-- No new `single` PR, because three are open.
+#47266 (batch) was merged, so it leaves the state.

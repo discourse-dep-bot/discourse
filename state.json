@@ -190,9 +190,9 @@
       "branch": "deps/rack-2.2.26",
       "base_sha": "8d8dff277f0791a5db6a2fcd808b49537f382721",
       "head_sha": "6a8f1aed3758a56b998319dc651956733f9e3564",
-      "status": "draft",
+      "status": "ready",
       "replaces": null,
-      "ready_at": null,
+      "ready_at": "2026-12-03T12:16:52Z",
       "comments_seen_at": "2026-12-03T11:36:35Z",
       "updates": [
         {
@@ -203,7 +203,12 @@
         }
       ],
       "fixes": [],
-      "ci": null,
+      "ci": {
+        "head_sha": "6a8f1aed3758a56b998319dc651956733f9e3564",
+        "result": "green",
+        "retries": 0,
+        "failing": []
+      },
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-03T11:36:35Z"

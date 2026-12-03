@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-03T11:01:11Z",
-    "expires_at": "2026-12-03T13:01:11Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 47264,
@@ -37,6 +34,36 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-03T11:05:56Z"
+    },
+    {
+      "number": 47265,
+      "kind": "single",
+      "branch": "deps/redis-6.1.1",
+      "base_sha": "01674364b84d23f7b5a1913986a2d0c43a57f3e2",
+      "head_sha": "b468e8efb545ec4fe5497f6d8e630d6996e2f6e1",
+      "status": "draft",
+      "replaces": null,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-03T11:06:29Z",
+      "updates": [
+        {
+          "ecosystem": "gem",
+          "name": "redis",
+          "from": "6.0.0",
+          "to": "6.1.1"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "redis-client",
+          "from": "0.30.1",
+          "to": "0.31.0"
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-03T11:06:29Z"
     }
   ],
   "held": [
@@ -287,14 +314,6 @@
       "reason": "most of the tar advisories published on 2026-12-01 and 2026-12-02 (such as GHSA-25mm-r35j-6hgm and GHSA-7c32-79xj-j3jp) are fixed only in tar 8, and node-gyp 13.1.0 and pacote 22.0.1, the newest releases, allow only tar 7, so it would need a pnpm override; #47189 moves tar to 7.5.24, which fixes GHSA-ph3c-p786-j4rp",
       "since": "2026-12-02",
       "recheck_after": "2027-01-02"
-    },
-    {
-      "ecosystem": "gem",
-      "name": "redis",
-      "versions": "= 6.1.0",
-      "reason": "6.1.0 can drop a message or raise RedisClient::ProtocolError in subscribe when a message arrives in parts, and MessageBus uses subscribe; 6.1.1 fixes it and is 7 days old on 2026-12-03",
-      "since": "2026-12-02",
-      "recheck_after": "2026-12-03"
     }
   ],
   "handed_over": []

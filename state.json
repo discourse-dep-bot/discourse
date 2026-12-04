@@ -121,42 +121,13 @@
       "opened_at": "2026-12-03T12:47:14Z"
     },
     {
-      "number": 47281,
-      "kind": "batch",
-      "branch": "deps/batch-20261203-1348",
-      "base_sha": "407825f5c407105fbdd3e33340cfd40fd0df0b7b",
-      "head_sha": "4c55bbe77649ea53b70cc921bb9baaa9c5ea0cd4",
-      "status": "ready",
-      "replaces": null,
-      "ready_at": "2026-12-03T14:16:44Z",
-      "comments_seen_at": "2026-12-03T13:49:19Z",
-      "updates": [
-        {
-          "ecosystem": "gem",
-          "name": "hashie",
-          "from": "5.1.0",
-          "to": "5.2.0"
-        }
-      ],
-      "fixes": [],
-      "ci": {
-        "head_sha": "4c55bbe77649ea53b70cc921bb9baaa9c5ea0cd4",
-        "result": "green",
-        "retries": 0,
-        "failing": []
-      },
-      "bisect": null,
-      "escalated_at": null,
-      "opened_at": "2026-12-03T13:49:19Z"
-    },
-    {
       "number": 47305,
       "kind": "batch",
       "branch": "deps/batch-20261204-1427",
       "base_sha": "7e2ec243b0469c4bd0245f8a46f77b335a12e336",
       "head_sha": "10123e5c1338c3b9aac81937724a6bc517fbcfcb",
       "status": "ready",
-      "replaces": 47281,
+      "replaces": null,
       "ready_at": "2026-12-04T14:56:20Z",
       "comments_seen_at": "2026-12-04T14:28:51Z",
       "updates": [

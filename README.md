@@ -11,8 +11,7 @@ A run is in progress. Its lease expires at 2026-12-04T16:55:29Z.
 | [#47268](https://github.com/discourse/discourse/pull/47268) | single | ready | green | 1 |  |
 | [#47270](https://github.com/discourse/discourse/pull/47270) | single | ready | green | 1 |  |
 | [#47274](https://github.com/discourse/discourse/pull/47274) | single | ready | green | 3 |  |
-| [#47281](https://github.com/discourse/discourse/pull/47281) | batch | ready | green | 1 |  |
-| [#47305](https://github.com/discourse/discourse/pull/47305) | batch | ready | green | 8 | replaces [#47281](https://github.com/discourse/discourse/pull/47281) |
+| [#47305](https://github.com/discourse/discourse/pull/47305) | batch | ready | green | 8 |  |
 
 ### [#47268](https://github.com/discourse/discourse/pull/47268) single
 
@@ -27,10 +26,6 @@ A run is in progress. Its lease expires at 2026-12-04T16:55:29Z.
 - `rolldown` 1.2.19 → 1.3.3 (npm)
 - `vite` 8.2.4 → 8.4.0 (npm)
 - `@rolldown/pluginutils` 1.0.1 → 1.1.1 (npm)
-
-### [#47281](https://github.com/discourse/discourse/pull/47281) batch
-
-- `hashie` 5.1.0 → 5.2.0 (gem)
 
 ### [#47305](https://github.com/discourse/discourse/pull/47305) batch
 

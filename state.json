@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-04T16:40:30Z",
-    "expires_at": "2026-12-04T18:40:30Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 47268,
@@ -442,7 +439,7 @@
       "ecosystem": "npm",
       "name": "tar",
       "versions": ">= 8.0.0",
-      "reason": "most of the tar advisories published on 2026-12-01 and 2026-12-02 (such as GHSA-25mm-r35j-6hgm and GHSA-7c32-79xj-j3jp) are fixed only in tar 8, and node-gyp 13.1.0 and pacote 22.0.1, the newest releases, allow only tar 7, so it would need a pnpm override; #47189 moves tar to 7.5.24, which fixes GHSA-ph3c-p786-j4rp",
+      "reason": "most of the tar advisories published on 2026-12-01 and 2026-12-02 (such as GHSA-25mm-r35j-6hgm and GHSA-7c32-79xj-j3jp) are fixed only in tar 8, and node-gyp 13.1.0 and pacote 22.0.2, the newest releases, allow only tar 7, so it would need a pnpm override; #47189 moves tar to 7.5.24, which fixes GHSA-ph3c-p786-j4rp",
       "since": "2026-12-02",
       "recheck_after": "2027-01-02"
     }

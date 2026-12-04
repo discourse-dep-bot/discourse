@@ -148,6 +148,85 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-03T13:49:19Z"
+    },
+    {
+      "number": 47305,
+      "kind": "batch",
+      "branch": "deps/batch-20261204-1427",
+      "base_sha": "7e2ec243b0469c4bd0245f8a46f77b335a12e336",
+      "head_sha": "10123e5c1338c3b9aac81937724a6bc517fbcfcb",
+      "status": "draft",
+      "replaces": 47281,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-04T14:28:51Z",
+      "updates": [
+        {
+          "ecosystem": "gem",
+          "name": "hashie",
+          "from": "5.1.0",
+          "to": "5.2.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "rubocop-rspec",
+          "from": "3.10.2",
+          "to": "3.11.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "webmock",
+          "from": "3.41.0",
+          "to": "3.42.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "yard",
+          "from": "0.9.45",
+          "to": "0.9.46"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/view",
+          "from": "6.44.1",
+          "to": "6.44.2",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@discourse/lint-configs",
+          "from": "3.11.0",
+          "to": "3.12.0",
+          "manifests": [
+            "package.json",
+            "docs/developer-guides/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "immer",
+          "from": "11.2.10",
+          "to": "11.2.13",
+          "manifests": [
+            "frontend/discourse/package.json"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "name": "postcss",
+          "from": "8.5.33",
+          "to": "8.5.34",
+          "manifests": [
+            "frontend/asset-processor/package.json"
+          ]
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-04T14:28:51Z"
     }
   ],
   "held": [

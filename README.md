@@ -10,7 +10,6 @@ A run is in progress. Its lease expires at 2026-12-29T16:04:39Z.
 | --- | --- | --- | --- | --- | --- |
 | [#47268](https://github.com/discourse/discourse/pull/47268) | single | ready | green | 1 |  |
 | [#47270](https://github.com/discourse/discourse/pull/47270) | single | ready | green | 1 |  |
-| [#47274](https://github.com/discourse/discourse/pull/47274) | single | ready | green | 3 |  |
 | [#47305](https://github.com/discourse/discourse/pull/47305) | batch | ready | green | 8 |  |
 | [#48816](https://github.com/discourse/discourse/pull/48816) | alerts | draft | running | 14 |  |
 
@@ -21,12 +20,6 @@ A run is in progress. Its lease expires at 2026-12-29T16:04:39Z.
 ### [#47270](https://github.com/discourse/discourse/pull/47270) single
 
 - `@glimmer/syntax` 0.95.0 → 0.97.0 (npm)
-
-### [#47274](https://github.com/discourse/discourse/pull/47274) single
-
-- `rolldown` 1.2.19 → 1.3.3 (npm)
-- `vite` 8.2.4 → 8.4.0 (npm)
-- `@rolldown/pluginutils` 1.0.1 → 1.1.1 (npm)
 
 ### [#47305](https://github.com/discourse/discourse/pull/47305) batch
 
@@ -94,7 +87,6 @@ A run is in progress. Its lease expires at 2026-12-29T16:04:39Z.
 
 ## Latest activity
 
-### 2026-12-29T14:08:46Z
+### 2026-12-29T14:08:58Z
 
-- Opened #48816 (alerts) as a draft on `6866ce0e68` with 11 gems that `bundle-audit` flags (bootsnap, crass, css_parser, nokogiri, omniauth, pdf-reader, rdoc, rubyzip, sanitize, simplecov, websocket-driver) and the npm packages `semver` and `http-cache-semantics`. Each gem goes to the lowest release that fixes its advisories.
-- Held `parse5` 8.1.1: the vulnerable copy comes from jsdom 25 under the held `@embroider/*` packages. The glob and minimatch holds stay, because ember-cli 7.5.0 and babel-plugin-module-resolver 5.0.3 still allow only the vulnerable majors.
+- Closed #47274 (`rolldown` 1.3.3), because main has `rolldown` 1.5.1 and `vite` 8.4.5 from #48308. `@rolldown/pluginutils` moves to the batch.

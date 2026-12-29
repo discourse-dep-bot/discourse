@@ -1,6 +1,9 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "run_id": "2026-12-29T15:20:55Z",
+    "expires_at": "2026-12-29T17:20:55Z"
+  },
   "prs": [
     {
       "number": 47270,

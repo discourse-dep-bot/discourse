@@ -39,98 +39,14 @@
       "opened_at": "2026-12-03T12:04:39Z"
     },
     {
-      "number": 47305,
-      "kind": "batch",
-      "branch": "deps/batch-20261204-1427",
-      "base_sha": "7e2ec243b0469c4bd0245f8a46f77b335a12e336",
-      "head_sha": "10123e5c1338c3b9aac81937724a6bc517fbcfcb",
-      "status": "ready",
-      "replaces": null,
-      "ready_at": "2026-12-04T14:56:20Z",
-      "comments_seen_at": "2026-12-04T14:28:51Z",
-      "updates": [
-        {
-          "ecosystem": "gem",
-          "name": "hashie",
-          "from": "5.1.0",
-          "to": "5.2.0"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "rubocop-rspec",
-          "from": "3.10.2",
-          "to": "3.11.0"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "webmock",
-          "from": "3.41.0",
-          "to": "3.42.0"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "yard",
-          "from": "0.9.45",
-          "to": "0.9.46"
-        },
-        {
-          "ecosystem": "npm",
-          "name": "@codemirror/view",
-          "from": "6.44.1",
-          "to": "6.44.2",
-          "manifests": [
-            "frontend/discourse/package.json"
-          ]
-        },
-        {
-          "ecosystem": "npm",
-          "name": "@discourse/lint-configs",
-          "from": "3.11.0",
-          "to": "3.12.0",
-          "manifests": [
-            "package.json",
-            "docs/developer-guides/package.json"
-          ]
-        },
-        {
-          "ecosystem": "npm",
-          "name": "immer",
-          "from": "11.2.10",
-          "to": "11.2.13",
-          "manifests": [
-            "frontend/discourse/package.json"
-          ]
-        },
-        {
-          "ecosystem": "npm",
-          "name": "postcss",
-          "from": "8.5.33",
-          "to": "8.5.34",
-          "manifests": [
-            "frontend/asset-processor/package.json"
-          ]
-        }
-      ],
-      "fixes": [],
-      "ci": {
-        "head_sha": "10123e5c1338c3b9aac81937724a6bc517fbcfcb",
-        "result": "green",
-        "retries": 0,
-        "failing": []
-      },
-      "bisect": null,
-      "escalated_at": null,
-      "opened_at": "2026-12-04T14:28:51Z"
-    },
-    {
       "number": 48818,
       "kind": "batch",
       "branch": "deps/batch-20261229-1440",
       "base_sha": "5660f5f00674ce69d0b9a37e09dde1268b88ba12",
       "head_sha": "996da442bcb4743407f325ee9f9855156b0445b7",
-      "status": "draft",
-      "replaces": 47305,
-      "ready_at": null,
+      "status": "ready",
+      "replaces": null,
+      "ready_at": "2026-12-29T14:51:47Z",
       "comments_seen_at": "2026-12-29T14:18:08Z",
       "updates": [
         {
@@ -647,7 +563,12 @@
         }
       ],
       "fixes": [],
-      "ci": null,
+      "ci": {
+        "head_sha": "996da442bcb4743407f325ee9f9855156b0445b7",
+        "result": "green",
+        "retries": 0,
+        "failing": []
+      },
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-29T14:16:38Z"

@@ -9,23 +9,11 @@ A run is in progress. Its lease expires at 2026-12-29T16:51:14Z.
 | PR | Kind | Status | CI | Updates | Notes |
 | --- | --- | --- | --- | --- | --- |
 | [#47270](https://github.com/discourse/discourse/pull/47270) | single | ready | green | 1 |  |
-| [#47305](https://github.com/discourse/discourse/pull/47305) | batch | ready | green | 8 |  |
-| [#48818](https://github.com/discourse/discourse/pull/48818) | batch | draft | running | 69 | replaces [#47305](https://github.com/discourse/discourse/pull/47305) |
+| [#48818](https://github.com/discourse/discourse/pull/48818) | batch | ready | green | 69 |  |
 
 ### [#47270](https://github.com/discourse/discourse/pull/47270) single
 
 - `@glimmer/syntax` 0.95.0 → 0.97.0 (npm)
-
-### [#47305](https://github.com/discourse/discourse/pull/47305) batch
-
-- `hashie` 5.1.0 → 5.2.0 (gem)
-- `rubocop-rspec` 3.10.2 → 3.11.0 (gem)
-- `webmock` 3.41.0 → 3.42.0 (gem)
-- `yard` 0.9.45 → 0.9.46 (gem)
-- `@codemirror/view` 6.44.1 → 6.44.2 (npm)
-- `@discourse/lint-configs` 3.11.0 → 3.12.0 (npm)
-- `immer` 11.2.10 → 11.2.13 (npm)
-- `postcss` 8.5.33 → 8.5.34 (npm)
 
 ### [#48818](https://github.com/discourse/discourse/pull/48818) batch
 

@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-29T14:04:39Z",
-    "expires_at": "2026-12-29T16:04:39Z"
-  },
+  "lease": null,
   "prs": [
-    {
-      "number": 47268,
-      "kind": "single",
-      "branch": "deps/rack-2.2.26",
-      "base_sha": "8d8dff277f0791a5db6a2fcd808b49537f382721",
-      "head_sha": "6a8f1aed3758a56b998319dc651956733f9e3564",
-      "status": "ready",
-      "replaces": null,
-      "ready_at": "2026-12-03T12:16:52Z",
-      "comments_seen_at": "2026-12-03T11:36:35Z",
-      "updates": [
-        {
-          "ecosystem": "gem",
-          "name": "rack",
-          "from": "2.2.25",
-          "to": "2.2.26"
-        }
-      ],
-      "fixes": [],
-      "ci": {
-        "head_sha": "6a8f1aed3758a56b998319dc651956733f9e3564",
-        "result": "green",
-        "retries": 0,
-        "failing": []
-      },
-      "bisect": null,
-      "escalated_at": null,
-      "opened_at": "2026-12-03T11:36:35Z"
-    },
     {
       "number": 47270,
       "kind": "single",
@@ -157,9 +125,9 @@
       "branch": "deps/alerts-20261229-1415",
       "base_sha": "6866ce0e6879f4b2dd1ecda4ec2a40d39d3e03b2",
       "head_sha": "a600023d9f06ec7ca1151cea225113f830035120",
-      "status": "draft",
+      "status": "ready",
       "replaces": null,
-      "ready_at": null,
+      "ready_at": "2026-12-29T14:17:11Z",
       "comments_seen_at": "2026-12-29T14:08:46Z",
       "updates": [
         {
@@ -251,7 +219,12 @@
         }
       ],
       "fixes": [],
-      "ci": null,
+      "ci": {
+        "head_sha": "a600023d9f06ec7ca1151cea225113f830035120",
+        "result": "green",
+        "retries": 0,
+        "failing": []
+      },
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-29T14:08:46Z"
@@ -262,9 +235,9 @@
       "branch": "deps/rack-2.2.26-20261229-1430",
       "base_sha": "6866ce0e6879f4b2dd1ecda4ec2a40d39d3e03b2",
       "head_sha": "ea4a01d4c291b31e3acfbcd8e395dda9ad5de5ab",
-      "status": "draft",
-      "replaces": 47268,
-      "ready_at": null,
+      "status": "ready",
+      "replaces": null,
+      "ready_at": "2026-12-29T14:17:11Z",
       "comments_seen_at": "2026-12-29T14:09:33Z",
       "updates": [
         {
@@ -275,7 +248,12 @@
         }
       ],
       "fixes": [],
-      "ci": null,
+      "ci": {
+        "head_sha": "ea4a01d4c291b31e3acfbcd8e395dda9ad5de5ab",
+        "result": "green",
+        "retries": 0,
+        "failing": []
+      },
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-29T14:09:33Z"

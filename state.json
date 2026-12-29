@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-29T15:06:14Z",
-    "expires_at": "2026-12-29T17:06:14Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 47270,
@@ -624,14 +621,6 @@
       "recheck_after": "2027-01-29"
     },
     {
-      "ecosystem": "gem",
-      "name": "capybara-playwright-driver",
-      "versions": ">= 0.5.12",
-      "reason": "fill_in types long values one key at a time, which slows down system tests; 0.5.11 is not on rubygems.org",
-      "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
-    },
-    {
       "ecosystem": "npm",
       "name": "@ember/test-helpers",
       "versions": ">= 5.5.0",
@@ -669,7 +658,7 @@
       "versions": "> 10.6.0",
       "reason": "@discourse/lint-configs pins it",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "npm",
@@ -677,7 +666,7 @@
       "versions": "> 3.8.1",
       "reason": "@discourse/lint-configs pins it",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "npm",
@@ -685,7 +674,7 @@
       "versions": "> 17.5.0",
       "reason": "@discourse/lint-configs pins it",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "gem",
@@ -693,7 +682,7 @@
       "versions": ">= 3.17.8",
       "reason": "3.17.8 drops its ostruct dependency, and lib/onebox.rb requires ostruct, which Ruby 4.0 does not ship; needs gem \"ostruct\" in the Gemfile (found in #46453)",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "npm",
@@ -701,7 +690,7 @@
       "versions": ">= 7.4.0",
       "reason": "7.4 raises its browser floor to iOS 16.6 and Safari 18.5, and frontend/discourse/config/targets.js still lists Safari 16.4 and iOS 16.4; a person must decide whether Discourse drops those",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "gem",
@@ -742,22 +731,6 @@
       "reason": "4.2.2 is the only release that fixes GHSA-pf75-2v58-7mxg and GHSA-vvhm-j6m8-64cw, and rack-protection 4 needs rack 3, which the Gemfile does not allow (rack < 3)",
       "since": "2026-11-23",
       "recheck_after": "2027-01-29"
-    },
-    {
-      "ecosystem": "npm",
-      "name": "playwright",
-      "versions": ">= 1.65.0",
-      "reason": "Chrome for Testing 159, which playwright 1.65 installs, rejects origin \"*\" in the Storage.clearDataForOrigin call that clear_storage in spec/support/system/capybara_patches.rb sends, so every system test fails; a person needs to change clear_storage (found in #46817)",
-      "since": "2026-11-24",
-      "recheck_after": "2026-12-24"
-    },
-    {
-      "ecosystem": "gem",
-      "name": "playwright-ruby-client",
-      "versions": ">= 1.65.0",
-      "reason": "Chrome for Testing 159, which playwright 1.65 installs, rejects origin \"*\" in the Storage.clearDataForOrigin call that clear_storage in spec/support/system/capybara_patches.rb sends, so every system test fails; a person needs to change clear_storage (found in #46817)",
-      "since": "2026-11-24",
-      "recheck_after": "2026-12-24"
     },
     {
       "ecosystem": "gem",

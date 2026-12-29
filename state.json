@@ -255,6 +255,30 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-29T14:08:46Z"
+    },
+    {
+      "number": 48817,
+      "kind": "single",
+      "branch": "deps/rack-2.2.26-20261229-1430",
+      "base_sha": "6866ce0e6879f4b2dd1ecda4ec2a40d39d3e03b2",
+      "head_sha": "ea4a01d4c291b31e3acfbcd8e395dda9ad5de5ab",
+      "status": "draft",
+      "replaces": 47268,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-29T14:09:33Z",
+      "updates": [
+        {
+          "ecosystem": "gem",
+          "name": "rack",
+          "from": "2.2.25",
+          "to": "2.2.26"
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-29T14:09:33Z"
     }
   ],
   "held": [

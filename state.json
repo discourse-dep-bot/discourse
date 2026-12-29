@@ -1,9 +1,6 @@
 {
   "version": 1,
-  "lease": {
-    "run_id": "2026-12-29T14:36:09Z",
-    "expires_at": "2026-12-29T16:36:09Z"
-  },
+  "lease": null,
   "prs": [
     {
       "number": 47270,
@@ -123,154 +120,15 @@
       "opened_at": "2026-12-04T14:28:51Z"
     },
     {
-      "number": 48816,
-      "kind": "alerts",
-      "branch": "deps/alerts-20261229-1415",
-      "base_sha": "6866ce0e6879f4b2dd1ecda4ec2a40d39d3e03b2",
-      "head_sha": "a600023d9f06ec7ca1151cea225113f830035120",
-      "status": "ready",
-      "replaces": null,
-      "ready_at": "2026-12-29T14:17:11Z",
-      "comments_seen_at": "2026-12-29T14:08:46Z",
-      "updates": [
-        {
-          "ecosystem": "gem",
-          "name": "bootsnap",
-          "from": "1.26.2",
-          "to": "1.27.1"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "crass",
-          "from": "1.0.8",
-          "to": "1.0.10"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "css_parser",
-          "from": "3.4.0",
-          "to": "3.7.0"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "nokogiri",
-          "from": "1.19.7",
-          "to": "1.19.8"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "omniauth",
-          "from": "2.4.2",
-          "to": "2.4.3"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "pdf-reader",
-          "from": "2.16.0",
-          "to": "2.18.0"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "rdoc",
-          "from": "8.1.0",
-          "to": "8.2.0"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "rubyzip",
-          "from": "3.7.0",
-          "to": "3.9.0"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "sanitize",
-          "from": "7.0.2",
-          "to": "7.0.4"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "simplecov",
-          "from": "1.3.2",
-          "to": "1.3.3"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "websocket-driver",
-          "from": "0.9.0",
-          "to": "0.9.2"
-        },
-        {
-          "ecosystem": "npm",
-          "name": "semver",
-          "from": "5.7.2",
-          "to": "5.7.3",
-          "manifests": []
-        },
-        {
-          "ecosystem": "npm",
-          "name": "semver",
-          "from": "6.3.1",
-          "to": "6.3.2",
-          "manifests": []
-        },
-        {
-          "ecosystem": "npm",
-          "name": "http-cache-semantics",
-          "from": "4.1.1",
-          "to": "4.3.0",
-          "manifests": []
-        }
-      ],
-      "fixes": [],
-      "ci": {
-        "head_sha": "a600023d9f06ec7ca1151cea225113f830035120",
-        "result": "green",
-        "retries": 0,
-        "failing": []
-      },
-      "bisect": null,
-      "escalated_at": null,
-      "opened_at": "2026-12-29T14:08:46Z"
-    },
-    {
-      "number": 48817,
-      "kind": "single",
-      "branch": "deps/rack-2.2.26-20261229-1430",
-      "base_sha": "6866ce0e6879f4b2dd1ecda4ec2a40d39d3e03b2",
-      "head_sha": "ea4a01d4c291b31e3acfbcd8e395dda9ad5de5ab",
-      "status": "ready",
-      "replaces": null,
-      "ready_at": "2026-12-29T14:17:11Z",
-      "comments_seen_at": "2026-12-29T14:09:33Z",
-      "updates": [
-        {
-          "ecosystem": "gem",
-          "name": "rack",
-          "from": "2.2.25",
-          "to": "2.2.26"
-        }
-      ],
-      "fixes": [],
-      "ci": {
-        "head_sha": "ea4a01d4c291b31e3acfbcd8e395dda9ad5de5ab",
-        "result": "green",
-        "retries": 0,
-        "failing": []
-      },
-      "bisect": null,
-      "escalated_at": null,
-      "opened_at": "2026-12-29T14:09:33Z"
-    },
-    {
       "number": 48818,
       "kind": "batch",
       "branch": "deps/batch-20261229-1440",
-      "base_sha": "6866ce0e6879f4b2dd1ecda4ec2a40d39d3e03b2",
-      "head_sha": "3ae86ad2389dece254f8548adca457bf51c52188",
+      "base_sha": "5660f5f00674ce69d0b9a37e09dde1268b88ba12",
+      "head_sha": "996da442bcb4743407f325ee9f9855156b0445b7",
       "status": "draft",
       "replaces": 47305,
       "ready_at": null,
-      "comments_seen_at": "2026-12-29T14:16:38Z",
+      "comments_seen_at": "2026-12-29T14:18:08Z",
       "updates": [
         {
           "ecosystem": "gem",
@@ -289,12 +147,6 @@
           "name": "aws-partitions",
           "from": "1.1312.0",
           "to": "1.1325.0"
-        },
-        {
-          "ecosystem": "gem",
-          "name": "csv",
-          "from": "3.3.7",
-          "to": "3.3.8"
         },
         {
           "ecosystem": "gem",
@@ -681,16 +533,6 @@
         },
         {
           "ecosystem": "npm",
-          "name": "markdown-it",
-          "from": "15.0.3",
-          "to": "15.2.0",
-          "manifests": [
-            "frontend/discourse-markdown-it/package.json",
-            "frontend/pretty-text-processor/package.json"
-          ]
-        },
-        {
-          "ecosystem": "npm",
           "name": "postcss",
           "from": "8.5.33",
           "to": "8.5.35",
@@ -762,15 +604,6 @@
             "frontend/asset-processor/package.json",
             "frontend/discourse/package.json",
             "frontend/playwright-runner/package.json"
-          ]
-        },
-        {
-          "ecosystem": "npm",
-          "name": "@tanstack/virtual-core",
-          "from": "3.19.13",
-          "to": "3.22.2",
-          "manifests": [
-            "frontend/discourse/package.json"
           ]
         },
         {
@@ -864,7 +697,7 @@
       "versions": ">= 2.1.0",
       "reason": "2.1.0 blocks cross-origin redirects by default. GHSA-h4fh-g8xf-8255 (critical) is fixed only in 2.1.0: 2.0.26 is protected only when OAuth2::Client.new gets allow_cross_origin_redirects: false, which lib/auth/google_oauth2_authenticator.rb and the omniauth strategies do not pass; a person must decide between 2.1.0 and that option",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "gem",
@@ -984,7 +817,7 @@
       "versions": ">= 4.0.0",
       "reason": "4.2.2 is the only release that fixes GHSA-pf75-2v58-7mxg and GHSA-vvhm-j6m8-64cw, and rack-protection 4 needs rack 3, which the Gemfile does not allow (rack < 3)",
       "since": "2026-11-23",
-      "recheck_after": "2026-12-23"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "npm",
@@ -1063,6 +896,30 @@
       "name": "parse5",
       "versions": ">= 8.1.1",
       "reason": "GHSA-wp8c-jm64-5g84 is fixed only in parse5 8.1.1, and the vulnerable copy comes from jsdom 25, which @embroider/core and @embroider/vite depend on; @embroider/* is held",
+      "since": "2026-12-29",
+      "recheck_after": "2027-01-29"
+    },
+    {
+      "ecosystem": "gem",
+      "name": "csv",
+      "versions": ">= 3.3.8",
+      "reason": "3.3.8 adds a COPYING file, so licensed reports its license as \"other\" and the Licenses workflow fails (#48818). csv is a Ruby default gem; adding it to the ignored list in .licensed.yml would fix it, which is a change for a person to make",
+      "since": "2026-12-29",
+      "recheck_after": "2027-01-29"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "markdown-it",
+      "versions": ">= 15.2.0",
+      "reason": "15.2.0 changes how paragraphs continue after link reference definitions, and in #48818 spec/lib/pretty_text_spec.rb:2801 (upload references kept when a post with repeated references is revised) and the pretty-text QUnit test \"does not count references inside image alt text against visible links\" fail",
+      "since": "2026-12-29",
+      "recheck_after": "2027-01-29"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@tanstack/virtual-core",
+      "versions": "> 3.19.13",
+      "reason": "3.22.2 breaks five DVirtualList \"padding token\" integration tests in #48818, such as \"a short list stays at its start when the token grows\" (scroll offset 24, expected 0); 3.22.2 keeps the scroll position when a virtualizer mounts into an element that is already scrolled (TanStack/virtual#1482), and 3.20 to 3.22 change scrollToIndex and padding handling",
       "since": "2026-12-29",
       "recheck_after": "2027-01-29"
     }

@@ -203,6 +203,111 @@
       "bisect": null,
       "escalated_at": null,
       "opened_at": "2026-12-04T14:28:51Z"
+    },
+    {
+      "number": 48816,
+      "kind": "alerts",
+      "branch": "deps/alerts-20261229-1415",
+      "base_sha": "6866ce0e6879f4b2dd1ecda4ec2a40d39d3e03b2",
+      "head_sha": "a600023d9f06ec7ca1151cea225113f830035120",
+      "status": "draft",
+      "replaces": null,
+      "ready_at": null,
+      "comments_seen_at": "2026-12-29T14:08:46Z",
+      "updates": [
+        {
+          "ecosystem": "gem",
+          "name": "bootsnap",
+          "from": "1.26.2",
+          "to": "1.27.1"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "crass",
+          "from": "1.0.8",
+          "to": "1.0.10"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "css_parser",
+          "from": "3.4.0",
+          "to": "3.7.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "nokogiri",
+          "from": "1.19.7",
+          "to": "1.19.8"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "omniauth",
+          "from": "2.4.2",
+          "to": "2.4.3"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "pdf-reader",
+          "from": "2.16.0",
+          "to": "2.18.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "rdoc",
+          "from": "8.1.0",
+          "to": "8.2.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "rubyzip",
+          "from": "3.7.0",
+          "to": "3.9.0"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "sanitize",
+          "from": "7.0.2",
+          "to": "7.0.4"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "simplecov",
+          "from": "1.3.2",
+          "to": "1.3.3"
+        },
+        {
+          "ecosystem": "gem",
+          "name": "websocket-driver",
+          "from": "0.9.0",
+          "to": "0.9.2"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "semver",
+          "from": "5.7.2",
+          "to": "5.7.3",
+          "manifests": []
+        },
+        {
+          "ecosystem": "npm",
+          "name": "semver",
+          "from": "6.3.1",
+          "to": "6.3.2",
+          "manifests": []
+        },
+        {
+          "ecosystem": "npm",
+          "name": "http-cache-semantics",
+          "from": "4.1.1",
+          "to": "4.3.0",
+          "manifests": []
+        }
+      ],
+      "fixes": [],
+      "ci": null,
+      "bisect": null,
+      "escalated_at": null,
+      "opened_at": "2026-12-29T14:08:46Z"
     }
   ],
   "held": [
@@ -210,9 +315,9 @@
       "ecosystem": "npm",
       "name": "glob",
       "versions": ">= 13.0.7",
-      "reason": "GHSA-3g3m-2fjr-6pw4 is fixed in glob 13.0.7 and 14.0.2, but the vulnerable copies are glob 9.3.5 and 10.5.0, and babel-plugin-module-resolver 5.0.3, the newest release, allows only glob 9; GHSA-qxr8-q827-836c affects glob 13.0.7 and is fixed only in 14.0.6, and ember-cli 7.4.0 and testem 3.21.5, the newest releases, allow only glob 13 (rimraf, cacache and @npmcli now allow glob 14); both would need a pnpm override",
+      "reason": "GHSA-3g3m-2fjr-6pw4 is fixed in glob 13.0.7 and 14.0.2, but the vulnerable copies are glob 9.3.5 and 10.5.0, and babel-plugin-module-resolver 5.0.3, the newest release, allows only glob 9; GHSA-qxr8-q827-836c affects glob 13.0.7 and is fixed only in 14.0.6, and ember-cli 7.5.0 and testem 3.21.5, the newest releases, allow only glob 13 (rimraf, cacache and @npmcli now allow glob 14); both would need a pnpm override",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "npm",
@@ -220,7 +325,7 @@
       "versions": ">= 11.0.1",
       "reason": "GHSA-g3hv-75wg-m249 is fixed only in minimatch 11.0.1 and GHSA-c859-jr93-m5j4 only in 11.0.8, and every package that installs minimatch allows only minimatch 3 to 10, so it would need a pnpm override",
       "since": "2026-11-18",
-      "recheck_after": "2026-12-18"
+      "recheck_after": "2027-01-29"
     },
     {
       "ecosystem": "gem",
@@ -445,6 +550,14 @@
       "reason": "most of the tar advisories published on 2026-12-01 and 2026-12-02 (such as GHSA-25mm-r35j-6hgm and GHSA-7c32-79xj-j3jp) are fixed only in tar 8, and node-gyp 13.1.0 and pacote 22.0.2, the newest releases, allow only tar 7, so it would need a pnpm override; #47189 moves tar to 7.5.24, which fixes GHSA-ph3c-p786-j4rp",
       "since": "2026-12-02",
       "recheck_after": "2027-01-02"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "parse5",
+      "versions": ">= 8.1.1",
+      "reason": "GHSA-wp8c-jm64-5g84 is fixed only in parse5 8.1.1, and the vulnerable copy comes from jsdom 25, which @embroider/core and @embroider/vite depend on; @embroider/* is held",
+      "since": "2026-12-29",
+      "recheck_after": "2027-01-29"
     }
   ],
   "handed_over": []
